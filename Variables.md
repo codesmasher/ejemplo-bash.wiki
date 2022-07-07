@@ -11,8 +11,10 @@ En cuanto el ambito de las variables declaradas por el usuario estas solo están
 
 Para ampliar el ambito de este tipo de variables es necesario exportar dicha variable, para hacerlo simplemente se debe indicarlo con la palabra reservada `export`. Por ejemplo:
 
-> `person="Enrique Sotelo Ponce"
-> export person` 
+```
+person="Enrique Sotelo Ponce"
+export person
+```
 
 Con ello las terminales hijas de la actual o los scripts que son llamados desde el que se encuentra en ejecución podran hacer uso de la variable declarada anteriormente.
 
