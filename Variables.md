@@ -1,5 +1,18 @@
 # Manejo de Variables
+
+Ejemplo de declaración y uso de variables en un bash script [creating_variables.sh](https://github.com/codesmasher/ejemplo-bash/blob/development/variables/creating_variables.sh).
+
 ## Variables de entorno (env)
+Las variables de entorno son inherentes de cualquier terminal o script, por ejemplo `HOME` o `PATH`. Pero es posible declarar una variable de entorno utilizando la palabra reservada `declare`, por ejemplo:
+
+```
+PERSON="ENRIQUE SOTELO"
+declare -x PERSON
+```
+Es posible listar las variables de entorno y sus valores usando el comando `env`, pero la lista de variables es extensa, por lo que una mejor solución sería `env | grep PERSON`.
+
+Para eliminar una variable y su contenido solo es necesario usar el comando `unset [nombre_variable]`.
+
 ## Variable local y su ambito
 La declaración de variables locales siguen las siguientes reglas:
 
