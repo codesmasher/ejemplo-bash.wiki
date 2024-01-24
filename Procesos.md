@@ -12,4 +12,15 @@ En Linux los nuevos procesos se crean mediante la función `fork()`. Cada proces
 
 **Procesos Zombis:** Cada proceso tiene una tabla de control de procesos la cual contiene información sobre sus procesos hijos, esta tabla es gestionada por el S.O. Puede que ocurra el caso en el que el proceso padre se encuentre suspendido o durmiendo y su proceso hijo es terminado, si esto ocurre el proceso padre no recibe aviso del suceso por lo que el proceso hijo es denominado proceso zombi. Cuando el proceso padre vuelve a estar activo recibe información sobre la eliminación del proceso hijo, actualiza la tabla de control y la eliminación del proceso hijo es completada.  
 
-**Procesos Demonios:** Los procesos demonios son aquellos que no están asociados a ninguna terminal y se ejecutan en segundo plano. Una ventaja de este tipo de procesos es que no son afectados por cambios en el `Bash shell`que los creo
+**Procesos Demonios:** Los procesos demonios son aquellos que no están asociados a ninguna terminal y se ejecutan en segundo plano. Una ventaja de este tipo de procesos es que no son afectados por cambios en el `Bash shell`que los creo.
+
+## Monitorear procesos
+Se puede monitorear los procesos mediante el uso del comando `ps`, a continuación listare ejemplos de su uso y la información que es desplegada en la terminal:
+1.  Listar los procesos asociados a la terminal, la información incluye el `PID` y el `PPID`.
+```
+ps -f
+```
+2. 
+```
+ps -lf
+```
